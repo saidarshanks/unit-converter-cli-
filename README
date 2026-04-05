@@ -1,0 +1,20 @@
+# Unit Converter CLI (Python)
+
+This is a beginner-friendly command-line tool built using Python.
+
+## Features
+
+* Convert weight (kg ↔ lbs)
+* Convert temperature (C ↔ F)
+* Menu-driven interface
+* Loop for continuous usage
+
+## What I learned
+
+* if/else conditions
+* while loops
+* user input handling
+
+## Note
+
+This is an early learning project. More features and improvements will be added later.
